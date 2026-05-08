@@ -1,0 +1,20 @@
+{
+  "name": "ctxfold",
+  "interface": {
+    "displayName": "ctxfold Local Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "ctxfold",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ctxfold"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

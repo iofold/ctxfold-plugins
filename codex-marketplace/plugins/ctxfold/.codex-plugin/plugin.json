@@ -1,0 +1,39 @@
+{
+  "name": "ctxfold",
+  "version": "0.1.0",
+  "description": "ctxfold context graph integration for authenticated recall, dynamic skill guidance, and summary-only trace capture.",
+  "author": {
+    "name": "ctxfold"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/iofold/ctxfold-plugins",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iofold/ctxfold-plugins"
+  },
+  "interface": {
+    "displayName": "ctxfold",
+    "shortDescription": "Context graph recall and self-improving skill capture",
+    "defaultPrompt": "Use ctxfold to recall relevant context and record useful workflow signals."
+  },
+  "contributes": {
+    "skills": [
+      "skills/ctxfold"
+    ],
+    "hooks": [
+      "hooks/hooks.json"
+    ],
+    "mcp": [
+      ".mcp.json"
+    ],
+    "scripts": [
+      "scripts/ctxfold-hook.mjs"
+    ],
+    "bins": [
+      "bin/ctxfold"
+    ]
+  },
+  "compatibility": {
+    "target": "codex"
+  }
+}

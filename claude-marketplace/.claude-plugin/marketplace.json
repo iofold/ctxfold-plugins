@@ -1,0 +1,30 @@
+{
+  "name": "ctxfold",
+  "owner": {
+    "name": "iofold",
+    "url": "https://github.com/iofold"
+  },
+  "metadata": {
+    "description": "ctxfold plugin marketplace for Claude and Codex agents",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ctxfold",
+      "description": "Context graph recall, dynamic skill guidance, and self-improving workflow capture.",
+      "author": {
+        "name": "iofold",
+        "url": "https://github.com/iofold"
+      },
+      "homepage": "https://github.com/iofold/ctxfold-plugins",
+      "tags": [
+        "ctxfold",
+        "mcp",
+        "memory",
+        "skills",
+        "workflow"
+      ],
+      "source": "./plugins/ctxfold"
+    }
+  ]
+}

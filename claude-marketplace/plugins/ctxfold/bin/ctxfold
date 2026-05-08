@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+set -eu
+if command -v ctxfold >/dev/null 2>&1; then
+  exec ctxfold "$@"
+fi
+if [ -n "${CTXFOLD_REPO:-}" ] && command -v pnpm >/dev/null 2>&1; then
+  exec pnpm --dir "$CTXFOLD_REPO" --silent cli "$@"
+fi
+echo "ctxfold CLI was not found. Install ctxfold globally or set CTXFOLD_REPO to the ctxfold checkout." >&2
+exit 127
