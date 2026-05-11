@@ -2,7 +2,7 @@
   "mcpServers": {
     "ctxfold": {
       "type": "http",
-      "url": "https://ctxfold-mcp.dev1.ctxmill.com/mcp"
+      "url": "https://ctxfold-mcp.demo.iofold.com/mcp"
     }
   }
 }

@@ -1,6 +1,6 @@
 # ctxfold Plugin (codex)
 
-MCP URL: `https://ctxfold-mcp.dev1.ctxmill.com/mcp`
+MCP URL: `https://ctxfold-mcp.demo.iofold.com/mcp`
 API URL: `https://ctxfold.dev1.ctxmill.com`
 
 The bootloader skill asks the agent to call ctxfold MCP tools for recall, dynamic skillpacks, trace summaries, user feedback, preferences, and workflow improvement signals.

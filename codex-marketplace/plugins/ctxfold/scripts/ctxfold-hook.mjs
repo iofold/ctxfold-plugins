@@ -5,7 +5,7 @@ import os from "node:os";
 import path from "node:path";
 
 const apiUrl = process.env.CTXFOLD_API_URL || "https://ctxfold.dev1.ctxmill.com";
-const mcpUrl = process.env.CTXFOLD_MCP_URL || "https://ctxfold-mcp.dev1.ctxmill.com/mcp";
+const mcpUrl = process.env.CTXFOLD_MCP_URL || "https://ctxfold-mcp.demo.iofold.com/mcp";
 const event = await readStdinJson();
 const hookName = String(event.hook_event_name || event.hook || process.env.CTXFOLD_HOOK_NAME || "unknown");
 const summary = summarize(event, hookName);

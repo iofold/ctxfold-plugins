@@ -15,7 +15,7 @@ The plugin teaches the agent to use ctxfold MCP tools for:
 Default MCP URL:
 
 ```text
-https://ctxfold-mcp.dev1.ctxmill.com/mcp
+https://ctxfold-mcp.demo.iofold.com/mcp
 ```
 
 The hosted MCP endpoint uses WorkOS/AuthKit OAuth and exposes:
