@@ -1,6 +1,6 @@
 {
   "name": "ctxfold",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "ctxfold context graph integration for authenticated recall, dynamic skill guidance, and summary-only trace capture.",
   "author": {
     "name": "ctxfold"
